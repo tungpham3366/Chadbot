@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("c7fab375-4769-48ef-8e79-b5e1076d8b28")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Chadbot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2973e17483eeb5148dc42c72021cdb0e3eaf3a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Chadbot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Chadbot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

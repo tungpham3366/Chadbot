@@ -14,11 +14,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 97,
+          "SelectedChildIndex": 98,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:66:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:59:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
             },
             {
               "$type": "Bookmark",
@@ -412,7 +416,7 @@
               "RelativeDocumentMoniker": "Chadbot\\Program.cs",
               "ToolTip": "D:\\GitHub_Project\\Chadbot\\Chadbot\\Chadbot\\Chadbot\\Program.cs",
               "RelativeToolTip": "Chadbot\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAvwDAAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-05T09:30:28.267Z",
               "EditorCaption": ""
